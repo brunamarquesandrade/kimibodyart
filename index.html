@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KimiBödyArt | Joalheria em titânio e ouro</title>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@800&family=Outfit:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Menu -->
+  <nav>
+    <span class="logo"><img src="img/estrela.svg" alt="">KimiBödyArt</span>
+    <a href="#pastas">Catálogo</a>
+    <a href="#cuidados">Cuidados</a>
+    <button id="abrir">Sacola (<span id="qtd">0</span>)</button>
+  </nav>
+
+  <!-- Topo -->
+  <header class="hero">
+    <div class="simbolo">
+      <img src="img/estrela.svg" alt="Símbolo KimiBödyArt">
+    </div>
+    <h1>KimiBödyArt</h1>
+    <p class="sub">Curadoria alternativa · Joalheria em titânio e ouro</p>
+    <div class="menu">
+      <a class="neon" href="#pastas"><i>≪</i> Catálogos <i>≫</i></a>
+      <a class="neon" href="https://api.whatsapp.com/send/?phone=5553981067056&type=phone_number&app_absent=0&text=Quero%20marcar%20um%20hor%C3%A1rio" target="_blank" rel="noopener"><i>≪</i> Marcar horário <i>≫</i></a>
+      <a class="neon" href="https://api.whatsapp.com/send/?phone=5553981067056&type=phone_number&app_absent=0&text=Quero%20solicitar%20um%20projeto" target="_blank" rel="noopener"><i>≪</i> Solicitar projetos <i>≫</i></a>
+      <a class="neon" href="https://api.whatsapp.com/send/?phone=5553981067056&type=phone_number&app_absent=0&text=Quero%20a%20tabela%20de%20anodiza%C3%A7%C3%A3o" target="_blank" rel="noopener"><i>≪</i> Anodização // tabela <i>≫</i></a>
+    </div>
+    <div class="infos">
+      <div class="caixa">
+        <small>Agenda aberta</small>Pelotas
+      </div>
+      <a class="caixa" href="https://api.whatsapp.com/send/?phone=5553981067056&type=phone_number&app_absent=0&text=Guest%20S%C3%A3o%20Paulo" target="_blank" rel="noopener"><small>Atendimento convidado</small>Guest São Paulo</a>
+      <a class="caixa" href="#cuidados"><small>Acabou de perfurar?</small>Cuidados pós perfuração</a>
+    </div>
+  </header>
+  <div class="faixa" aria-hidden="true">
+    <div>
+      CURADORIA ALTERNATIVA ✴ TITÂNIO E OURO ✴ ENVIOS PARA TODO BRASIL ✴ CURADORIA ALTERNATIVA ✴ TITÂNIO E OURO ✴ ENVIOS PARA TODO BRASIL ✴ CURADORIA ALTERNATIVA ✴ TITÂNIO E OURO ✴ ENVIOS PARA TODO BRASIL ✴ CURADORIA ALTERNATIVA ✴ TITÂNIO E OURO ✴ ENVIOS PARA TODO BRASIL ✴
+    </div>
+  </div>
+
+  <!-- Pastas do catálogo -->
+  <section id="pastas">
+    <h2>Catálogos</h2>
+    <p>Clique na pasta para ver o catálogo · Anodização disponível</p>
+    <div class="pastas">
+      <button class="pasta" data-cat="Argolas" aria-label="Argolas"><img src="img/pasta-argolas.webp" alt=""></button>
+      <button class="pasta" data-cat="Topos" aria-label="Topos"><img src="img/pasta-topos.webp" alt=""></button>
+      <button class="pasta" data-cat="Correntes e pingentes" aria-label="Correntes e pingentes"><img src="img/pasta-correntes.webp" alt=""></button>
+      <button class="pasta" data-cat="Mamilos" aria-label="Mamilos"><img src="img/pasta-mamilos.webp" alt=""></button>
+      <button class="pasta" data-cat="Microdermal" aria-label="Microdermal"><img src="img/pasta-microdermal.webp" alt=""></button>
+      <button class="pasta" data-cat="Navel" aria-label="Navel"><img src="img/pasta-navel.webp" alt=""></button>
+      <button class="pasta" data-cat="Transversal" aria-label="Transversal"><img src="img/pasta-transversal.webp" alt=""></button>
+    </div>
+  </section>
+
+  <!-- Lista de peças -->
+  <section id="catalogo">
+    <h2>Catálogo</h2>
+    <div class="filtros" id="filtros">
+    </div>
+    <div class="grid" id="grid">
+    </div>
+  </section>
+
+  <!-- Cuidados pós perfuração -->
+  <section id="cuidados">
+    <div class="cp">
+      <div class="topo">
+        <h2>Cuidados pós<br>perfuração</h2><img src="img/estrela.svg" alt="">
+      </div>
+      <div class="vidro">
+        <p>Você vai precisar de:</p>
+        <div class="tres">
+          <figure>
+            <figcaption>Flaconetes de<br>soro fisiológico</figcaption><img src="img/soro.webp" alt="">
+          </figure>
+          <figure>
+            <figcaption>Sabonete líquido<br>neutro glicerinado</figcaption><img src="img/sabonete.webp" alt="">
+          </figure>
+          <figure>
+            <figcaption>Gaze estéril</figcaption><img src="img/gaze.webp" alt="">
+          </figure>
+        </div>
+      </div>
+      <div class="duas">
+        <ul class="nota">
+          <li>Lave bem as mãos <b>antes</b> de tocar no seu piercing</li>
+          <li>Lave-o com <b>sabonete líquido neutro</b> no banho</li>
+          <li><b>Evite atritos!</b> Toque no seu piercing apenas quando for lavar e hidratar</li>
+          <li><b>Não</b> gire ou retire a joia, quanto mais repouso, melhor</li>
+          <li><b>Não</b> durma em cima do seu piercing</li>
+        </ul>
+        <div class="centro">
+          <img class="luva" src="img/luva-compressa.webp" alt="">
+          <h3>Compressa com<br>soro fisiológico</h3><span class="selo">Ajuda mas não salva!</span>
+        </div>
+      </div>
+      <div class="duas">
+        <div class="vidro">
+          Molhe a gaze com soro <b>gelado</b> e coloque na perfuração de 5 a 10 minutos, 2x ao dia. Ajuda a <b>desinchar</b> a área e diminui o desconforto na primeira semana
+        </div><img class="luva" src="img/luva-gaze.webp" alt="">
+      </div>
+      <h3>“Posso tirar as casquinhas?”</h3>
+      <div class="duas cot">
+        <img class="luva" src="img/cotonetes.webp" alt="">
+        <div class="vidro">
+          Após o banho é o único momento que você pode retirar as casquinhas, pois estarão amolecidas. Utilize gaze ou cotonetes para auxiliar
+        </div>
+      </div>
+      <p>Outras dicas...</p>
+      <ul class="vidro">
+        <li><b>Mantenha a perfuração seca após o banho e compressa</b></li>
+        <li>Cuide da sua imunidade. Alimentação, sono e beber água ajudam na cicatrização</li>
+        <li><b>Nada de cosméticos ou maquiagem na área</b> durante o período de cicatrização</li>
+        <li>Evite álcool e outras drogas</li>
+        <li>Evite contato com fluidos corporais de outras pessoas ou animais nas primeiras semanas</li>
+        <li>Mantenha <b>contato com seu Body Piercer</b></li>
+        <li>Sem praias, banhos de imersão, saunas ou piscinas <b>no primeiro mês</b></li>
+      </ul>
+    </div>
+    <p class="home">
+    <a href="#">HOME</a></p>
+  </section>
+
+  <!-- Rodapé -->
+  <footer>
+    <img class="estrela-f" src="img/estrela.svg" alt="">
+    <div class="redes">
+      <a href="https://www.instagram.com/kimibodyart/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://br.pinterest.com/kimibodyart/" target="_blank" rel="noopener">Pinterest</a>
+      <a href="https://api.whatsapp.com/send/?phone=5553981067056&type=phone_number&app_absent=0&text=" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </footer>
+
+  <!-- Sacola de compras -->
+  <aside id="sacola">
+    <button id="fechar">Fechar</button>
+    <h2>Sacola</h2>
+    <div id="itens">
+    </div>
+    <p id="total"></p><br>
+    <button id="finalizar">Finalizar pelo WhatsApp</button>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
